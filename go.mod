@@ -7,8 +7,11 @@ toolchain go1.24.6
 require (
 	github.com/google/uuid v1.4.0
 	github.com/lib/pq v1.10.9
-    github.com/shirou/gopsutil v3.21.11+incompatible
+	github.com/shirou/gopsutil v3.21.11+incompatible
+	github.com/streadway/amqp v1.1.0
 )
+
+require github.com/stretchr/testify v1.11.1 // indirect
 
 // gopsutil
 require (

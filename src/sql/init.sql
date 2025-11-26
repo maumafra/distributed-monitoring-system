@@ -1,7 +1,7 @@
 create table if not exists nodes (
     id text primary key,
     name text,
-    uptime_s bigint,
+    uptime_seconds bigint,
     last_heartbeat timestamp with time zone,
     is_leader boolean default false
 );
